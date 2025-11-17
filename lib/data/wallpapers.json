@@ -1,0 +1,823 @@
+{
+  "wallpapers": [
+    {
+      "id": "1",
+      "title": "Mountain Sunset",
+      "url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1080&q=80",
+      "category": "Nature",
+      "author": "Nature Photographer"
+    },
+    {
+      "id": "2",
+      "title": "Ocean Waves",
+      "url": "https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=1080&q=80",
+      "category": "Nature",
+      "author": "Ocean Lover"
+    },
+    {
+      "id": "3",
+      "title": "City Lights",
+      "url": "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=1080&q=80",
+      "category": "Urban",
+      "author": "City Explorer"
+    },
+    {
+      "id": "4",
+      "title": "Forest Path",
+      "url": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1080&q=80",
+      "category": "Nature",
+      "author": "Forest Walker"
+    },
+    {
+      "id": "5",
+      "title": "Desert Dunes",
+      "url": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1080&q=80",
+      "category": "Nature",
+      "author": "Desert Traveler"
+    },
+    {
+      "id": "6",
+      "title": "Abstract Art",
+      "url": "https://images.unsplash.com/photo-1557672172-298e090bd0f1?w=1080&q=80",
+      "category": "Abstract",
+      "author": "Digital Artist"
+    },
+    {
+      "id": "7",
+      "title": "Space Galaxy",
+      "url": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1080&q=80",
+      "category": "Space",
+      "author": "Space Enthusiast"
+    },
+    {
+      "id": "8",
+      "title": "Tropical Beach",
+      "url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1080&q=80",
+      "category": "Nature",
+      "author": "Beach Lover"
+    },
+    {
+      "id": "9",
+      "title": "Neon City",
+      "url": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1080&q=80",
+      "category": "Urban",
+      "author": "Neon Dreams"
+    },
+    {
+      "id": "10",
+      "title": "Mountain Lake",
+      "url": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=1080&q=80",
+      "category": "Nature",
+      "author": "Mountain Explorer"
+    },
+    {
+      "id": "11",
+      "title": "Minimalist Design",
+      "url": "https://images.unsplash.com/photo-1557682250-33bd709cbe85?w=1080&q=80",
+      "category": "Abstract",
+      "author": "Minimalist"
+    },
+    {
+      "id": "12",
+      "title": "Waterfall",
+      "url": "https://images.unsplash.com/photo-1512273222628-4daea6e55abb?w=1080&q=80",
+      "category": "Nature",
+      "author": "Waterfall Seeker"
+    },
+    {
+      "id": "13",
+      "title": "Starry Night",
+      "url": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1080&q=80",
+      "category": "Space",
+      "author": "Stargazer"
+    },
+    {
+      "id": "14",
+      "title": "Sunset Sky",
+      "url": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1080&q=80",
+      "category": "Nature",
+      "author": "Sky Watcher"
+    },
+    {
+      "id": "15",
+      "title": "Modern Architecture",
+      "url": "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1080&q=80",
+      "category": "Urban",
+      "author": "Architect"
+    },
+    {
+      "id": "16",
+      "title": "Sunset Over Mountains",
+      "url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1080&q=80",
+      "category": "Nature",
+      "author": "Mountain Photographer"
+    },
+    {
+      "id": "17",
+      "title": "Blue Ocean",
+      "url": "https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=1080&q=80",
+      "category": "Nature",
+      "author": "Ocean Photographer"
+    },
+    {
+      "id": "18",
+      "title": "Night Cityscape",
+      "url": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=1080&q=80",
+      "category": "Urban",
+      "author": "City Photographer"
+    },
+    {
+      "id": "19",
+      "title": "Green Forest",
+      "url": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=1080&q=80",
+      "category": "Nature",
+      "author": "Forest Photographer"
+    },
+    {
+      "id": "20",
+      "title": "Abstract Colors",
+      "url": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1080&q=80",
+      "category": "Abstract",
+      "author": "Abstract Artist"
+    },
+    {
+      "id": "21",
+      "title": "Cold Mountain Lake",
+      "url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?w=1200",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "22",
+      "title": "Aurora Lights",
+      "url": "https://images.pexels.com/photos/258112/pexels-photo-258112.jpeg?w=1200",
+      "category": "Space",
+      "author": "Pexels"
+    },
+    {
+      "id": "23",
+      "title": "Night Highway",
+      "url": "https://images.pexels.com/photos/315938/pexels-photo-315938.jpeg?w=1200",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "24",
+      "title": "Blue Abstract Waves",
+      "url": "https://images.pexels.com/photos/356004/pexels-photo-356004.jpeg?w=1200",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "25",
+      "title": "Rocky Beach",
+      "url": "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?w=1200",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "26",
+      "title": "Urban Skyline",
+      "url": "https://images.pexels.com/photos/338515/pexels-photo-338515.jpeg?w=1200",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "27",
+      "title": "Abstract Gradient",
+      "url": "https://images.pexels.com/photos/698324/pexels-photo-698324.jpeg?w=1200",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "28",
+      "title": "Green Hills",
+      "url": "https://images.pexels.com/photos/240040/pexels-photo-240040.jpeg?w=1200",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "29",
+      "title": "Pink Galaxy",
+      "url": "https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg?w=1200",
+      "category": "Space",
+      "author": "Pexels"
+    },
+    {
+      "id": "30",
+      "title": "Industrial Pipes",
+      "url": "https://images.pexels.com/photos/236089/pexels-photo-236089.jpeg?w=1200",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "31",
+      "title": "Color smoke",
+      "url": "https://images.pexels.com/photos/1186116/pexels-photo-1186116.jpeg?w=1200",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "32",
+      "title": "Glowing Tunnel",
+      "url": "https://images.pexels.com/photos/258677/pexels-photo-258677.jpeg?w=1200",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "33",
+      "title": "Pink Clouds",
+      "url": "https://images.pexels.com/photos/91216/pexels-photo-91216.jpeg?w=1200",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "34",
+      "title": "Asteroid Field",
+      "url": "https://images.pexels.com/photos/1103977/pexels-photo-1103977.jpeg?w=1200",
+      "category": "Space",
+      "author": "Pexels"
+    },
+    {
+      "id": "35",
+      "title": "City Reflections",
+      "url": "https://images.pexels.com/photos/327482/pexels-photo-327482.jpeg?w=1200",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "36",
+      "title": "Purple Liquid",
+      "url": "https://images.pexels.com/photos/268943/pexels-photo-268943.jpeg?w=1200",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "37",
+      "title": "Mountain Valley",
+      "url": "https://images.pexels.com/photos/1323550/pexels-photo-1323550.jpeg?w=1200",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "38",
+      "title": "Light Trails",
+      "url": "https://images.pexels.com/photos/315938/pexels-photo-315938.jpeg?w=1200",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "39",
+      "title": "Blue Fire Abstract",
+      "url": "https://images.pexels.com/photos/92904/pexels-photo-92904.jpeg?w=1200",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "40",
+      "title": "Rainy Street",
+      "url": "https://images.pexels.com/photos/1103970/pexels-photo-1103970.jpeg?w=1200",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "41",
+      "title": "Foggy Mountain",
+      "url": "https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg?w=1200",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "42",
+      "title": "Palm Beach",
+      "url": "https://images.pexels.com/photos/248797/pexels-photo-248797.jpeg?w=1200",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "43",
+      "title": "Blue Shapes",
+      "url": "https://images.pexels.com/photos/261187/pexels-photo-261187.jpeg?w=1200",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "44",
+      "title": "Galaxy Stars",
+      "url": "https://images.pexels.com/photos/733475/pexels-photo-733475.jpeg?w=1200",
+      "category": "Space",
+      "author": "Pexels"
+    },
+    {
+      "id": "45",
+      "title": "Forest Leaves",
+      "url": "https://images.pexels.com/photos/15286/pexels-photo.jpg?w=1200",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "46",
+      "title": "Glass Building",
+      "url": "https://images.pexels.com/photos/323705/pexels-photo-323705.jpeg?w=1200",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "47",
+      "title": "Color Splash",
+      "url": "https://images.pexels.com/photos/1193743/pexels-photo-1193743.jpeg?w=1200",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "48",
+      "title": "Night Bridge",
+      "url": "https://images.pexels.com/photos/356830/pexels-photo-356830.jpeg?w=1200",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "49",
+      "title": "Jungle Waterfall",
+      "url": "https://images.pexels.com/photos/570040/pexels-photo-570040.jpeg?w=1200",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "50",
+      "title": "River Stream",
+      "url": "https://images.pexels.com/photos/1562058/pexels-photo-1562058.jpeg?w=1200",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "51",
+      "title": "Milky Way",
+      "url": "https://images.pexels.com/photos/1146134/pexels-photo-1146134.jpeg?w=1200",
+      "category": "Space",
+      "author": "Pexels"
+    },
+    {
+      "id": "52",
+      "title": "Purple Nebula",
+      "url": "https://images.pexels.com/photos/1252890/pexels-photo-1252890.jpeg?w=1200",
+      "category": "Space",
+      "author": "Pexels"
+    },
+    {
+      "id": "53",
+      "title": "Blue City",
+      "url": "https://images.pexels.com/photos/210115/pexels-photo-210115.jpeg?w=1200",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "54",
+      "title": "Chrome Swirl",
+      "url": "https://images.pexels.com/photos/1089420/pexels-photo-1089420.jpeg?w=1200",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "55",
+      "title": "Cosmic Burst",
+      "url": "https://images.pexels.com/photos/268966/pexels-photo-268966.jpeg?w=1200",
+      "category": "Space",
+      "author": "Pexels"
+    },
+    {
+      "id": "56",
+      "title": "Sea Cliff",
+      "url": "https://images.pexels.com/photos/164341/pexels-photo-164341.jpeg?w=1200",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "57",
+      "title": "Fire Colors",
+      "url": "https://images.pexels.com/photos/207580/pexels-photo-207580.jpeg?w=1200",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "58",
+      "title": "Foggy Mountains",
+      "url": "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "59",
+      "title": "City Neon Lights",
+      "url": "https://images.pexels.com/photos/310983/pexels-photo-310983.jpeg",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "60",
+      "title": "Cyberpunk Street",
+      "url": "https://images.pexels.com/photos/340152/pexels-photo-340152.jpeg",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "61",
+      "title": "Blue Aurora",
+      "url": "https://images.pexels.com/photos/3225517/pexels-photo-3225517.jpeg",
+      "category": "Sky",
+      "author": "Pexels"
+    },
+    {
+      "id": "62",
+      "title": "Starry Night",
+      "url": "https://images.pexels.com/photos/1257860/pexels-photo-1257860.jpeg",
+      "category": "Sky",
+      "author": "Pexels"
+    },
+    {
+      "id": "63",
+      "title": "Road Perspective",
+      "url": "https://images.pexels.com/photos/39811/pexels-photo-39811.jpeg",
+      "category": "Road",
+      "author": "Pexels"
+    },
+    {
+      "id": "64",
+      "title": "Red Neon Girl",
+      "url": "https://images.pexels.com/photos/2100063/pexels-photo-2100063.jpeg",
+      "category": "People",
+      "author": "Pexels"
+    },
+    {
+      "id": "65",
+      "title": "Fantasy Sunrise",
+      "url": "https://images.pexels.com/photos/462162/pexels-photo-462162.jpeg",
+      "category": "Sky",
+      "author": "Pexels"
+    },
+    {
+      "id": "66",
+      "title": "Abstract Blue Wave",
+      "url": "https://images.pexels.com/photos/3560044/pexels-photo-3560044.jpeg",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "67",
+      "title": "Dark Minimal Hills",
+      "url": "https://images.pexels.com/photos/1434608/pexels-photo-1434608.jpeg",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "68",
+      "title": "Rainy Glass",
+      "url": "https://images.pexels.com/photos/949592/pexels-photo-949592.jpeg",
+      "category": "Art",
+      "author": "Pexels"
+    },
+    {
+      "id": "69",
+      "title": "Ocean Waves",
+      "url": "https://images.pexels.com/photos/1089455/pexels-photo-1089455.jpeg",
+      "category": "Ocean",
+      "author": "Pexels"
+    },
+    {
+      "id": "70",
+      "title": "Palm Trees Sunset",
+      "url": "https://images.pexels.com/photos/82256/pexels-photo-82256.jpeg",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "71",
+      "title": "Orange Mist",
+      "url": "https://images.pexels.com/photos/462355/pexels-photo-462355.jpeg",
+      "category": "Sky",
+      "author": "Pexels"
+    },
+    {
+      "id": "72",
+      "title": "Fire Abstract",
+      "url": "https://images.pexels.com/photos/227675/pexels-photo-227675.jpeg",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "73",
+      "title": "Sunset Over Ridge",
+      "url": "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "74",
+      "title": "Misty Forest Path",
+      "url": "https://images.pexels.com/photos/15286/pexels-photo.jpg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "75",
+      "title": "Neon Night Street",
+      "url": "https://images.pexels.com/photos/2405033/pexels-photo-2405033.jpeg?w=1080",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "76",
+      "title": "Blue Mountain Lake",
+      "url": "https://images.pexels.com/photos/1562058/pexels-photo-1562058.jpeg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "77",
+      "title": "Golden Desert Dunes",
+      "url": "https://images.pexels.com/photos/248797/pexels-photo-248797.jpeg?w=1080",
+      "category": "Desert",
+      "author": "Pexels"
+    },
+    {
+      "id": "78",
+      "title": "City Reflections",
+      "url": "https://images.pexels.com/photos/327482/pexels-photo-327482.jpeg?w=1080",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "79",
+      "title": "Aurora Over Snow",
+      "url": "https://images.pexels.com/photos/258112/pexels-photo-258112.jpeg?w=1080",
+      "category": "Space",
+      "author": "Pexels"
+    },
+    {
+      "id": "80",
+      "title": "Palm Trees at Sunset",
+      "url": "https://images.pexels.com/photos/82256/pexels-photo-82256.jpeg?w=1080",
+      "category": "Beach",
+      "author": "Pexels"
+    },
+    {
+      "id": "81",
+      "title": "Tropical Waterfall",
+      "url": "https://images.pexels.com/photos/570040/pexels-photo-570040.jpeg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "82",
+      "title": "Fog Over Hills",
+      "url": "https://images.pexels.com/photos/240040/pexels-photo-240040.jpeg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "83",
+      "title": "Purple Galaxy",
+      "url": "https://images.pexels.com/photos/1252890/pexels-photo-1252890.jpeg?w=1080",
+      "category": "Space",
+      "author": "Pexels"
+    },
+    {
+      "id": "84",
+      "title": "Night Bridge Lights",
+      "url": "https://images.pexels.com/photos/356830/pexels-photo-356830.jpeg?w=1080",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "85",
+      "title": "Rocky Sea Cliff",
+      "url": "https://images.pexels.com/photos/164341/pexels-photo-164341.jpeg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "86",
+      "title": "Minimal Plant Macro",
+      "url": "https://images.pexels.com/photos/15259/pexels-photo-15259.jpeg?w=1080",
+      "category": "Minimal",
+      "author": "Pexels"
+    },
+    {
+      "id": "87",
+      "title": "City Skyline Dusk",
+      "url": "https://images.pexels.com/photos/338515/pexels-photo-338515.jpeg?w=1080",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "88",
+      "title": "Stormy Ocean",
+      "url": "https://images.pexels.com/photos/1089455/pexels-photo-1089455.jpeg?w=1080",
+      "category": "Ocean",
+      "author": "Pexels"
+    },
+    {
+      "id": "89",
+      "title": "Color Smoke Abstract",
+      "url": "https://images.pexels.com/photos/1193743/pexels-photo-1193743.jpeg?w=1080",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "90",
+      "title": "Sunrise Over River",
+      "url": "https://images.pexels.com/photos/462355/pexels-photo-462355.jpeg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "91",
+      "title": "Urban Rain Night",
+      "url": "https://images.pexels.com/photos/1103970/pexels-photo-1103970.jpeg?w=1080",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "92",
+      "title": "Mountain Valley Mist",
+      "url": "https://images.pexels.com/photos/1323550/pexels-photo-1323550.jpeg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "93",
+      "title": "Abstract Chrome",
+      "url": "https://images.pexels.com/photos/1089420/pexels-photo-1089420.jpeg?w=1080",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "94",
+      "title": "Blue Hour Street",
+      "url": "https://images.pexels.com/photos/210115/pexels-photo-210115.jpeg?w=1080",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "95",
+      "title": "Snowy Peak",
+      "url": "https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "96",
+      "title": "Golden Cloud Sunset",
+      "url": "https://images.pexels.com/photos/40886/clouds-cloudporn-weather-lookup-40886.jpeg?w=1080",
+      "category": "Sky",
+      "author": "Pexels"
+    },
+    {
+      "id": "97",
+      "title": "Vintage Road",
+      "url": "https://pixabay.com/get/g9cf9b1c3e0c6b9b6ae6b5a7b4c8f7a9b0b0b0b0.jpg",
+      "category": "Road",
+      "author": "Pixabay"
+    },
+    {
+      "id": "98",
+      "title": "Tropical Cliff",
+      "url": "https://pixabay.com/get/g3b2f4d5c6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1.jpg",
+      "category": "Beach",
+      "author": "Pixabay"
+    },
+    {
+      "id": "99",
+      "title": "Neon Alley",
+      "url": "https://images.pexels.com/photos/3817398/pexels-photo-3817398.jpeg?w=1080",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "100",
+      "title": "Calm Lake Reflection",
+      "url": "https://images.pexels.com/photos/462162/pexels-photo-462162.jpeg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "101",
+      "title": "Abstract Light Trails",
+      "url": "https://images.pexels.com/photos/315938/pexels-photo-315938.jpeg?w=1080",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "102",
+      "title": "Violet Horizon",
+      "url": "https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg?w=1080",
+      "category": "Sky",
+      "author": "Pexels"
+    },
+    {
+      "id": "103",
+      "title": "Rock Arch Beach",
+      "url": "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?w=1080",
+      "category": "Beach",
+      "author": "Pexels"
+    },
+    {
+      "id": "104",
+      "title": "City Under Lights",
+      "url": "https://images.pexels.com/photos/1470507/pexels-photo-1470507.jpeg?w=1080",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "105",
+      "title": "Foggy Pine Woods",
+      "url": "https://images.pexels.com/photos/4827/nature-forest-trees-fog.jpg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "106",
+      "title": "Glowing Nebula",
+      "url": "https://images.pexels.com/photos/1146134/pexels-photo-1146134.jpeg?w=1080",
+      "category": "Space",
+      "author": "Pexels"
+    },
+    {
+      "id": "107",
+      "title": "Minimal Blue Gradient",
+      "url": "https://pixabay.com/get/gf1d2e3c4b5a69788766554433221100fff.jpg",
+      "category": "Minimal",
+      "author": "Pixabay"
+    },
+    {
+      "id": "108",
+      "title": "Abstract Paint Swirl",
+      "url": "https://images.pexels.com/photos/268966/pexels-photo-268966.jpeg?w=1080",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "109",
+      "title": "Moonlit Mountain",
+      "url": "https://images.pexels.com/photos/1461977/pexels-photo-1461977.jpeg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "110",
+      "title": "City Neon Reflection",
+      "url": "https://images.pexels.com/photos/2100063/pexels-photo-2100063.jpeg?w=1080",
+      "category": "Urban",
+      "author": "Pexels"
+    },
+    {
+      "id": "111",
+      "title": "Star Trails",
+      "url": "https://images.pexels.com/photos/1257860/pexels-photo-1257860.jpeg?w=1080",
+      "category": "Space",
+      "author": "Pexels"
+    },
+    {
+      "id": "112",
+      "title": "Blue Rock Faces",
+      "url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "113",
+      "title": "Crescent Night",
+      "url": "https://images.pexels.com/photos/47367/moon-surface-partial-eclipse-astronomy-47367.jpeg?w=1080",
+      "category": "Space",
+      "author": "Pexels"
+    },
+    {
+      "id": "114",
+      "title": "Lone Road Black",
+      "url": "https://images.pexels.com/photos/39811/pexels-photo-39811.jpeg?w=1080",
+      "category": "Road",
+      "author": "Pexels"
+    },
+    {
+      "id": "115",
+      "title": "Misty Lake Dawn",
+      "url": "https://images.pexels.com/photos/417073/pexels-photo-417073.jpeg?w=1080",
+      "category": "Nature",
+      "author": "Pexels"
+    },
+    {
+      "id": "116",
+      "title": "Abstract Neon Flow",
+      "url": "https://images.pexels.com/photos/92904/pexels-photo-92904.jpeg?w=1080",
+      "category": "Abstract",
+      "author": "Pexels"
+    },
+    {
+      "id": "117",
+      "title": "Cosmic Colors",
+      "url": "https://images.pexels.com/photos/2156/sky-space-dark-galaxy.jpg?w=1080",
+      "category": "Space",
+      "author": "Pexels"
+    }
+  ]
+}
